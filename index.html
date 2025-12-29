@@ -13,6 +13,7 @@
 </head>
 
 <body>
+    <script src="script.js"></script>
 
 <header>
     <h1>👨‍💻 GADDAM GANESH BABU</h1>
@@ -59,14 +60,24 @@
     </section>
 
     <section id="contact">
-        <h2>📬 Contact Me</h2>
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Message" required></textarea>
-            <button type="submit">📨 Send Message</button>
-        </form>
-    </section>
+    <h2>📬 Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name">
+        <small class="error"></small>
+
+        <input type="email" id="email" placeholder="Your Email">
+        <small class="error"></small>
+
+        <textarea id="message" placeholder="Message"></textarea>
+        <small class="error"></small>
+
+        <button type="submit">📨 Send Message</button>
+
+    </form>
+</section>
+
 
 </main>
 

@@ -179,3 +179,17 @@ footer {
         padding: 22px;
     }
 }
+/* Dark Mode */
+.dark-mode {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+.dark-mode section {
+    background: #0f172a;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background: #020617;
+}
